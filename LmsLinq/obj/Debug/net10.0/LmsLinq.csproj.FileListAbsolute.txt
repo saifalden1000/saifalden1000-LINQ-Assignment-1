@@ -1,0 +1,17 @@
+D:\seif\simulation\Assignments\LINQ Assignment 1\saifalden1000-LINQ-Assignment-1\LmsLinq\bin\Debug\net10.0\LmsLinq.exe
+D:\seif\simulation\Assignments\LINQ Assignment 1\saifalden1000-LINQ-Assignment-1\LmsLinq\bin\Debug\net10.0\LmsLinq.deps.json
+D:\seif\simulation\Assignments\LINQ Assignment 1\saifalden1000-LINQ-Assignment-1\LmsLinq\bin\Debug\net10.0\LmsLinq.runtimeconfig.json
+D:\seif\simulation\Assignments\LINQ Assignment 1\saifalden1000-LINQ-Assignment-1\LmsLinq\bin\Debug\net10.0\LmsLinq.runtimeconfig.dev.json
+D:\seif\simulation\Assignments\LINQ Assignment 1\saifalden1000-LINQ-Assignment-1\LmsLinq\bin\Debug\net10.0\LmsLinq.dll
+D:\seif\simulation\Assignments\LINQ Assignment 1\saifalden1000-LINQ-Assignment-1\LmsLinq\bin\Debug\net10.0\LmsLinq.pdb
+D:\seif\simulation\Assignments\LINQ Assignment 1\saifalden1000-LINQ-Assignment-1\LmsLinq\obj\Debug\net10.0\LmsLinq.GeneratedMSBuildEditorConfig.editorconfig
+D:\seif\simulation\Assignments\LINQ Assignment 1\saifalden1000-LINQ-Assignment-1\LmsLinq\obj\Debug\net10.0\LmsLinq.AssemblyInfoInputs.cache
+D:\seif\simulation\Assignments\LINQ Assignment 1\saifalden1000-LINQ-Assignment-1\LmsLinq\obj\Debug\net10.0\LmsLinq.AssemblyInfo.cs
+D:\seif\simulation\Assignments\LINQ Assignment 1\saifalden1000-LINQ-Assignment-1\LmsLinq\obj\Debug\net10.0\LmsLinq.csproj.CoreCompileInputs.cache
+D:\seif\simulation\Assignments\LINQ Assignment 1\saifalden1000-LINQ-Assignment-1\LmsLinq\obj\Debug\net10.0\LmsLinq.sourcelink.json
+D:\seif\simulation\Assignments\LINQ Assignment 1\saifalden1000-LINQ-Assignment-1\LmsLinq\obj\Debug\net10.0\LmsLinq.dll
+D:\seif\simulation\Assignments\LINQ Assignment 1\saifalden1000-LINQ-Assignment-1\LmsLinq\obj\Debug\net10.0\refint\LmsLinq.dll
+D:\seif\simulation\Assignments\LINQ Assignment 1\saifalden1000-LINQ-Assignment-1\LmsLinq\obj\Debug\net10.0\LmsLinq.pdb
+D:\seif\simulation\Assignments\LINQ Assignment 1\saifalden1000-LINQ-Assignment-1\LmsLinq\obj\Debug\net10.0\LmsLinq.genruntimeconfig.cache
+D:\seif\simulation\Assignments\LINQ Assignment 1\saifalden1000-LINQ-Assignment-1\LmsLinq\obj\Debug\net10.0\ref\LmsLinq.dll
+D:\seif\simulation\Assignments\LINQ Assignment 1\saifalden1000-LINQ-Assignment-1\LmsLinq\obj\Debug\net10.0\LmsLinq.csproj.Up2Date
